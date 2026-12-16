@@ -6,6 +6,7 @@
 .pnp.js
 bun.lockb
 bun.lock
+package-lock.json
 
 # testing
 /coverage
