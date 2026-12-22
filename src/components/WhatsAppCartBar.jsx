@@ -64,7 +64,7 @@ const WhatsAppCartBar = ({ items, onRemove, onClear }) => {
     try {
       localStorage.setItem('lu-include-location', includeLocation ? 'true' : 'false');
     } catch (error) {
-      if (process.env.NODE_ENV !== 'production') {
+      if (import.meta.env.MODE !== 'production') {
         console.warn('Failed to persist location preference', error);
       }
     }

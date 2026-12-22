@@ -2,7 +2,7 @@
 
 <div align="center">
   
-  ![](https://img.shields.io/badge/Longyu_Shop-2.5.0-f97316?style=for-the-badge&logo=vercel)
+  ![](https://img.shields.io/badge/Longyu_Shop-2.5.1-f97316?style=for-the-badge&logo=vercel)
   ![](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css)
   ![](https://img.shields.io/badge/Framer_Motion-10.16-FF0055?style=for-the-badge&logo=framer)
   
@@ -34,15 +34,15 @@
 **Frontend / UI:**
 * Vite
 * React
-* React Router
 * Tailwind CSS
-* Fontello
+* Framer Motion
+* Lucide Icons
 
 ## :shipit: Special Thanks
 * To Rafa, aka <a rel="noopener noreferrer" href="https://github.com/DarkWool">DarkWool</a>, for his work of art.
 
 **Animations:**
-* AOS
+* Framer Motion
 
 ## :brain: Acknowledgments
 
